@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Operating system
+.DS_Store
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+
+# Model and processing caches
+.cache/
+whisper_cache/
+
+# Environment secrets
+.env
+.env.*
+
+# Build artifacts
+build/
+dist/
+
+# Local environments, coverage and run outputs
+.venv*/
+.coverage
+work/
+test_output/
+data/

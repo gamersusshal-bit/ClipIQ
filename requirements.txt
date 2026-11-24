@@ -1,0 +1,3 @@
+# Dependencies have one source of truth: pyproject.toml.
+# Optional local transcription: python -m pip install -e '.[speech]'
+-e .
