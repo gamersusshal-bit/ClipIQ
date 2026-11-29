@@ -1,5 +1,7 @@
 # ClipIQ
 
+**Project page and review demo: [gamersusshal-bit.github.io/ClipIQ](https://gamersusshal-bit.github.io/ClipIQ/)**
+
 Local-first, reviewable video highlights. ClipIQ proposes events using audio,
 visual activity and optional speech, refines their boundaries, then exports
 playable clips. Every proposal needs human review: scores are relative heuristics,
