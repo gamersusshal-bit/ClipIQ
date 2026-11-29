@@ -5,12 +5,15 @@ visual activity and optional speech, refines their boundaries, then exports
 playable clips. Every proposal needs human review: scores are relative heuristics,
 not virality probabilities or semantic guarantees.
 
+![tests](https://github.com/gamersusshal-bit/ClipIQ/actions/workflows/tests.yml/badge.svg)
+
 ## Install on macOS / Apple Silicon
 
 Use Python 3.12 and FFmpeg. Existing project environments can be reused.
 
 ```bash
-cd /Users/venkatasushalnalanagu/clipiq
+git clone https://github.com/gamersusshal-bit/ClipIQ.git
+cd ClipIQ
 # Only if FFmpeg is absent:
 brew install ffmpeg
 # Only if the environment does not already exist:
@@ -37,7 +40,7 @@ model-loading behavior.
 ## Start the review application
 
 ```bash
-cd /Users/venkatasushalnalanagu/clipiq
+cd ClipIQ
 PYTHONPATH=src ./.venv312/bin/python -m clipiq review --output data/processed/clipiq
 ```
 
